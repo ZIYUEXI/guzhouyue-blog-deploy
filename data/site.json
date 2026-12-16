@@ -117,25 +117,30 @@
     }
   ],
   "almanac": {
-    "date": "2026-12-16",
-    "weekDay": "星期三",
+    "date": "2026-12-17",
+    "weekDay": "星期四",
     "lunarYear": "二零二六",
     "lunarMonth": "冬月大",
-    "lunarDay": "初八",
+    "lunarDay": "初九",
     "zodiac": "马",
     "solarTerm": "",
     "nextSolarTerm": "冬至",
     "nextSolarTermDate": "2026-12-22",
-    "dayGanzhi": "甲子",
+    "dayGanzhi": "乙丑",
     "monthGanzhi": "庚子",
     "yearGanzhi": "丙午",
-    "zodiacClash": "鼠日冲马",
-    "levelName": "诸事皆忌",
+    "zodiacClash": "牛日冲羊",
+    "levelName": "从宜亦从忌",
     "goodThings": [
-      "诸事不宜"
+      "祭祀",
+      "出行",
+      "结婚姻",
+      "宴会",
+      "嫁娶",
+      "沐浴"
     ],
     "badThings": [
-      "诸事不宜"
+      "冠带"
     ],
     "source": "cnlunar"
   },
